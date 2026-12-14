@@ -354,3 +354,14 @@ details.edu-box[open] summary::after{content:' −'}
 }
 @media (max-width:760px){#uslugi .row.pick{background:var(--stone)}}
 .nb{white-space:nowrap}
+
+.otz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(36px,6vh,64px) clamp(28px,4vw,64px);margin-top:clamp(40px,7vh,72px)}
+.otz figure{display:flex;flex-direction:column;justify-content:space-between;gap:24px;padding-top:24px;border-top:1px solid rgba(10,10,10,.25)}
+.otz blockquote{margin:0;font-size:clamp(17px,1.4vw,19px);line-height:1.55}
+.otz figcaption b{display:block;font:500 18px/1.2 var(--display)}
+.otz figcaption span{display:block;margin-top:4px;font-size:15px;opacity:.7}
+@media (max-width:1060px){.otz{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.otz{grid-template-columns:1fr}}
+.otz figure img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block}
+.otz figure{justify-content:flex-start}
+.otz figcaption{margin-top:auto}
